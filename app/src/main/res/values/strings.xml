@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Menu</string>
+    <string name="view_students">View Students</string>
+    <string-array name="student_names">
+        <item>Amina Hassan</item>
+        <item>Brian Mwangi</item>
+        <item>David Kimaro</item>
+        <item>Grace Mushi</item>
+        <item>Neema Joseph</item>
+    </string-array>
+</resources>
